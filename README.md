@@ -5,8 +5,8 @@
 | 仓库 / 链接 | 内容 |
 | --- | --- |
 | [yunqi-jichang-guide](https://github.com/hank1214/yunqi-jichang-guide) | 官方指南：套餐价格、客户端下载、Clash / sing-box / 小火箭 / v2rayN 订阅导入、连不上排查 |
-| [云起教程中心](https://m.mingfeng-mall.xyz/guide/?utm_source=gh_hank1214_profile) | 100+ 篇图文教程（客户端、AI 工具网络、常见报错） |
-| [Windows 远程电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_hank1214_profile) | 浏览器即用的 Windows 桌面，预装 VS Code、Cursor、Claude Code（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） |
+| [云起教程中心](https://m.mingfeng-mall.xyz/guide/?utm_source=gh_hank1214_profile) | 280+ 篇图文教程（客户端、AI 工具网络、常见报错） |
+| [AI 专用云电脑](https://m.mingfeng-mall.xyz/rd.html?utm_source=gh_hank1214_profile) | 一人一台独立 Windows，UU 远程直连，按小时租用（1 小时起），预装 Claude Code、Codex、Cursor、VS Code（Claude 账号需自备，限 Anthropic 支持的国家/地区使用） |
 | [发布页](https://go.yqlink.top:8443/go/) | 汇总所有可用入口，官网打不开时用 |
 | [TG 频道 @yunqi_jc](https://t.me/yunqi_jc) | 线路公告、维护通知、活动 |
 
