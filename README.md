@@ -1,6 +1,6 @@
 ### 你好，这里是云起机场运营方 👋
 
-我维护 **[云起机场](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214_profile)**：三网分线直连、台湾 / 日本住宅 IP，新用户可免费试用 6 小时 / 2GB，也有 [1 天体验卡](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass_profile#plans)（直连 ¥5 / 20GB，台湾住宅 AI 线路 ¥10 / 10GB）。
+我维护 **[云起机场](https://m.mingfeng-mall.xyz/?utm_source=gh_hank1214_profile)**：三网分线直连、台湾 / 日本住宅 IP，新用户可免费试用 6 小时 / 2GB，也有 [1 天体验卡](https://m.mingfeng-mall.xyz/?utm_source=gh_daypass_profile#plans)（新加坡直连 ¥5 / 20GB，台湾住宅 AI 线路 ¥10 / 10GB，都不限速）。
 
 | 仓库 / 链接 | 内容 |
 | --- | --- |
